@@ -1,0 +1,24 @@
+  <nav th:fragment="recherche" class="navbar navbar-light bg-light px-3 py-2">
+    <div class="container-fluid d-flex justify-content-between align-items-center">
+
+
+      <!-- Champ de recherche -->
+      <form th:action="@{/searchPlat}" method="get" class="d-flex align-items-center mb-0">
+        <div class="input-group input-group-outline me-4">
+          <label class="form-label">Recherche par nom</label>
+          <input type="text" class="form-control" name="query">
+        </div>
+        <div class="d-flex justify-content-center mt-2">
+          <button class="btn btn-outline-primary btn-sm" type="submit">
+            Recherche
+          </button>
+        </div>
+
+
+      </form>
+
+    </div>
+  </nav>
+
+
+

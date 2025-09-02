@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/head :: head}"></head>
+
+<body class="g-sidenav-show bg-gray-100">
+
+<!-- Sidebar -->
+<div th:replace="~{fragments/sidebar :: sidebar}"></div>
+
+<!-- Contenu principal -->
+<main class="main-content border-radius-lg">
+    <!-- Ton contenu ici -->
+    <div class="container-fluid py-4">
+        <h1>Bienvenue sur Ma Cantine</h1>
+    </div>
+
+    <!-- Footer -->
+    <div th:replace="~{fragments/footer :: footer}"></div>
+</main>
+
+<!-- Core JS Files -->
+<script src="js/core/popper.min.js"></script>
+<script src="js/core/bootstrap.min.js"></script>
+<script src="js/plugins/perfect-scrollbar.min.js"></script>
+<script src="js/plugins/smooth-scrollbar.min.js"></script>
+
+<script>
+    var win = navigator.platform.indexOf('Win') > -1;
+    if (win && document.querySelector('#sidenav-scrollbar')) {
+        var options = {
+            damping: '0.5'
+        };
+        Scrollbar.init(document.querySelector('#sidenav-scrollbar'), options);
+    }
+</script>
+
+<script async defer src="https://buttons.github.io/buttons.js"></script>
+<script src="js/material-dashboard.min.js?v=3.1.0"></script>
+</body>
+</html>
